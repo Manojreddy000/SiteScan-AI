@@ -2,6 +2,7 @@
 # Verified compatible versions (macOS arm64 / Linux / Windows, Python 3.9 - 3.14)
 
 streamlit>=1.35.0
+google-genai
 tensorflow>=2.22.0
 pyarrow>=18.0.0
 opencv-python-headless>=4.9.0
